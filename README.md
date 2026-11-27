@@ -1,4 +1,4 @@
-### 3. `Missao_Pratica_3_BackEnd_Estacio`
+### `Missao_Pratica_3_BackEnd_Estacio`
 
 ```md
 # Cadastro com JDBC e PostgreSQL
